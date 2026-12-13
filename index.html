@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Datenschutzerklärung – Kachel</title>
+    <meta
+      name="description"
+      content="Datenschutzerklärung der Chrome-Erweiterung Kachel – Tab-Übersicht."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --text: #1b2029;
+        --muted: #5b6675;
+        --line: #e3e7ee;
+        --accent: #1a73e8;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #12161d;
+          --text: #e8edf4;
+          --muted: #9aa7b8;
+          --line: #2a3340;
+          --accent: #8ab4f8;
+        }
+      }
+      body {
+        margin: 0;
+        padding: 48px 24px 96px;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 30px;
+        margin: 0 0 8px;
+        letter-spacing: -0.01em;
+      }
+      h2 {
+        font-size: 20px;
+        margin: 40px 0 12px;
+        padding-bottom: 6px;
+        border-bottom: 1px solid var(--line);
+      }
+      h3 {
+        font-size: 17px;
+        margin: 28px 0 8px;
+      }
+      p {
+        margin: 0 0 14px;
+      }
+      a {
+        color: var(--accent);
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.9em;
+        background: rgba(127, 127, 127, 0.14);
+        padding: 1px 5px;
+        border-radius: 5px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 0 0 18px;
+        font-size: 15px;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 9px 10px;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+      }
+      ul,
+      ol {
+        margin: 0 0 14px;
+        padding-left: 22px;
+      }
+      li {
+        margin-bottom: 8px;
+      }
+      footer {
+        margin-top: 48px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+<h1 id="datenschutzerklaerung-fuer-kachel">Datenschutzerklärung für Kachel</h1>
+      <p><strong>Stand:</strong> 13.12.2026 · <strong>Betrifft:</strong> die Chrome-Erweiterung „Kachel – Tab-Übersicht“</p>
+      <h2 id="kurzes-fazit">Kurzes Fazit</h2>
+      <p>Kachel liest Daten von Tabs, die Sie ohnehin offen haben, und verarbeitet sie ausschliesslich auf Ihrem Gerät. Es gibt keine Server, keine Konten, keine Telemetrie und keine Weitergabe an Dritte.</p>
+      <h2 id="welche-daten-die-erweiterung-verarbeitet">Welche Daten die Erweiterung verarbeitet</h2>
+      <table>
+      <thead><tr><th>Datum</th><th>Zweck</th><th>Speicherort</th></tr></thead>
+      <tbody>
+      <tr><td>Titel, URL und Favicon der offenen Tabs</td><td>Themen bilden, Board anzeigen, Chrome-Gruppen anlegen</td><td>Arbeitsspeicher des Browsers (<code>chrome.storage.session</code>), nicht dauerhaft</td></tr>
+      <tr><td>Anzahl und Zustand der Fenster</td><td>Vorschau des Zusammenlegens</td><td>Arbeitsspeicher des Browsers</td></tr>
+      <tr><td>Fensterbelegung vor dem Zusammenlegen</td><td>Rückgängig-Funktion</td><td>Arbeitsspeicher des Browsers, bis sie ausgeführt oder der Browser beendet wird</td></tr>
+      <tr><td>Ihre eigenen Themen-Namen, Zuordnungen und festgehaltenen Seiten</td><td>Ihre Eingriffe</td><td><code>chrome.storage.local</code> auf Ihrem Gerät</td></tr>
+      <tr><td>Ihre Einstellungen</td><td>Board als Tab oder Fenster, Kontextmenü, KI, Schwelle</td><td><code>chrome.storage.local</code> auf Ihrem Gerät</td></tr>
+      </tbody></table>
+      <h2 id="was-nicht-geschieht">Was <strong>nicht</strong> geschieht</h2>
+      <ul>
+      <li><strong>Keine Inhalte besuchter Seiten.</strong> Kachel verlangt keine Host-Berechtigungen und liest keinen Text von Webseiten. Verarbeitet werden nur Titel, URL und Favicon – also genau die Angaben, die Chrome ohnehin in der Tab-Leiste zeigt.</li>
+      <li><strong>Kein Netzwerk.</strong> Die Erweiterung enthält keinen Code, der Daten an einen Server sendet. Es gibt keine Telemetrie, keine Absturzberichte und keine Update-Prüfung.</li>
+      <li><strong>Keine Konten.</strong> Es gibt keine Anmeldung, keine Kennung, kein Profil.</li>
+      <li><strong>Keine Werbung, kein Tracking, keine Cookies.</strong></li>
+      <li><strong>Kein Zugriff durch Dritte.</strong> Niemand ausser Ihnen kann die Daten sehen.</li>
+      </ul>
+      <h2 id="optionale-lokale-ki">Optionale lokale KI</h2>
+      <p>Wenn Sie die Namensvorschläge der KI einschalten, übergibt die Erweiterung Titel und Domains der Tabs an das in Chrome eingebaute Sprachmodell (Gemini Nano). Dieses Modell läuft <strong>auf Ihrem Gerät</strong>; die Daten werden nicht an Google oder andere Server übertragen. Ist das Modell nicht verfügbar oder nicht bereit, bleibt die Erweiterung unverändert funktionsfähig und verwendet ihre eigene Themen-Engine. Das Modell wird von Chrome beim ersten Gebrauch heruntergeladen – das entscheidet Chrome, nicht Kachel.</p>
+      <h2 id="wie-sie-ihre-daten-loeschen">Wie Sie Ihre Daten löschen</h2>
+      <ul>
+      <li>Im Board entfernt die Schaltfläche <strong>„Zurücksetzen“</strong> alle eigenen Namen, Zuordnungen und festgehaltenen Seiten.</li>
+      <li>Die Einstellungen lassen sich in den Chrome-Einstellungen unter <strong>Erweiterungen → Kachel → Details → Speicher</strong> löschen.</li>
+      <li>Wird die Erweiterung deinstalliert, entfernt Chrome die zugehörigen Daten.</li>
+      </ul>
+      <h2 id="kontakt">Kontakt</h2>
+      <p>Fragen zur Erweiterung: siehe Repository und Issue-Bereich des Projekts.</p>
+      <footer>
+        Kachel – Tab-Übersicht · Die Erweiterung rechnet ausschliesslich auf dem
+        Gerät, auf dem sie installiert ist.
+      </footer>
+    </main>
+  </body>
+</html>
